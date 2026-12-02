@@ -17,7 +17,7 @@ Confusion matrix (rows=actual, columns=predicted):
 Actual normal       9495      216
 Actual attack       6142     6691
 
-Limitations:
+## Limitations:
 - This measures binary Normal/Attack classification, not recall for each attack type.
 - NSL-KDD is a historical benchmark and does not represent all current network traffic or threats.
 - The 0.90 threshold was chosen using a separate validation experiment; the earlier validation results do not guarantee test performance.
